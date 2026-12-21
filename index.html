@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101827">
+  <meta name="description" content="MXriseLS — a modern English learning platform for listening, reading, writing and speaking practice.">
+  <title>MXriseLS — English Learning Platform</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#" aria-label="MXriseLS home" data-page="dashboard">
+        <span class="brand-mark">M<span>X</span></span>
+        <span class="brand-name">MXrise<span>LS</span><small>ENGLISH STUDIO</small></span>
+      </a>
+      <div class="side-label">LEARNING SPACE</div>
+      <nav class="main-nav" aria-label="Main navigation">
+        <button class="nav-item active" data-page="dashboard"><span class="nav-icon">⌂</span> Dashboard</button>
+        <button class="nav-item" data-page="listening"><span class="nav-icon">◖</span> Listening <span class="nav-count">30</span></button>
+        <button class="nav-item" data-page="reading"><span class="nav-icon">▤</span> Reading</button>
+        <button class="nav-item" data-page="writing"><span class="nav-icon">✎</span> Writing</button>
+        <button class="nav-item" data-page="speaking"><span class="nav-icon">◉</span> Speaking</button>
+        <button class="nav-item" data-page="shadowing"><span class="nav-icon">〰</span> Shadowing</button>
+        <button class="nav-item" data-page="practice"><span class="nav-icon">▦</span> Mock practice</button>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="upgrade-card">
+          <div class="upgrade-orb">✦</div>
+          <strong>Your progress matters.</strong>
+          <p>Small steps every day lead to big results.</p>
+          <button class="text-button" data-page="practice">Explore practice <span>↗</span></button>
+        </div>
+        <div class="sidebar-foot"><span class="status-dot"></span> Your personal study space</div>
+      </div>
+    </aside>
+
+    <main class="main-area">
+      <header class="topbar">
+        <button class="mobile-menu" id="mobileMenu" aria-label="Open menu">☰</button>
+        <div class="breadcrumb"><span>MXriseLS</span><b>/</b><strong id="crumb">Dashboard</strong></div>
+        <div class="top-actions">
+          <div class="date-chip" id="todayDate">YOUR LEARNING SPACE</div>
+          <button class="avatar" title="Learner profile">L</button>
+        </div>
+      </header>
+      <div id="pageContent" class="page-content" aria-live="polite"></div>
+      <footer class="footer"><span>MXriseLS</span> · Build your English, one day at a time.</footer>
+    </main>
+  </div>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="script.js"></script>
+</body>
+</html>
